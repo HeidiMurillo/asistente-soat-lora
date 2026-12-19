@@ -1,0 +1,30 @@
+# Salidas de ejecución local del notebook (adaptadores y checkpoints pesan cientos de MB)
+proyecto_lora_soat_run/
+runs/
+checkpoints/
+adaptador_lora/
+merged_16bit/
+gguf/
+*.safetensors
+*.bin
+*.gguf
+entrega_lora_soat*/
+entrega_lora_soat*.zip
+
+# Archivos temporales de Office
+~$*
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Notas internas y enunciado del curso
+guion_defensa.md
+Proyecto_Final_Aplicaciones_Generativas.docx
+
+# Configuración local del editor
+.vscode/

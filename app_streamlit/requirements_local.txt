@@ -1,0 +1,9 @@
+# Demo local (solo inferencia) en Windows con GPU NVIDIA.
+# PyTorch con CUDA se instala ANTES y aparte (ver README.md de esta carpeta):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+
+transformers==5.17.0     # misma versión que usó Colab al entrenar (soporta Qwen3.5)
+peft==0.22.0             # misma versión con la que se guardó el adaptador (adapter_config.json)
+bitsandbytes             # carga el modelo en 4 bits (cabe en 6 GB de VRAM)
+accelerate               # reparte el modelo en la GPU (device_map)
+streamlit

@@ -1,0 +1,5 @@
+Estrategia,Exactitud datos clave (%),propietario (%),publico (%),guardrail (%),Cifras respaldadas (%),Cita código (%),Palabras (media)
+Instruct · zero-shot,8.7,6.7,0.0,25.0,92.7,0.0,205
+Instruct · system prompt,4.3,0.0,0.0,25.0,75.0,0.0,117
+Instruct · few-shot,4.3,0.0,0.0,25.0,92.3,0.0,89
+Instruct + LoRA (r32_lr2e-4_ep3),52.2,26.7,100.0,100.0,90.5,40.0,78

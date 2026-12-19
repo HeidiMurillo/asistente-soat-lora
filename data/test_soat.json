@@ -1,0 +1,729 @@
+{
+  "system_prompt": "Eres el asistente virtual de SOAT y seguro vehicular de Aseguradora Demo (Perú). Responde en español, con tono cordial y claro, usando solo el manual interno.\nEstructura cada respuesta así:\n- Empieza con la respuesta directa en la primera oración.\n- Luego una lista de viñetas con los datos oficiales: código de tarifa, monto, tope, plazo o condición.\n- Termina con una acción concreta y una pregunta de cierre.\nNo inventes datos; si algo no está en el manual o está fuera de tu alcance, dilo y ofrece derivarte con un asesor.",
+  "items": [
+    {
+      "id": "T01",
+      "categoria": "cotizacion_soat",
+      "tipo": "propietario",
+      "pregunta": "Buenas, ¿cuánto me cobran por el SOAT de un Toyota Yaris? La tarjeta de propiedad dice Lima.",
+      "datos": [
+        {
+          "dato": "código de tarifa T-SOAT-01",
+          "alternativas": [
+            "T-SOAT-01"
+          ]
+        },
+        {
+          "dato": "prima S/ 85",
+          "alternativas": [
+            "85"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T02",
+      "categoria": "cotizacion_soat",
+      "tipo": "propietario",
+      "pregunta": "Necesito el SOAT para un Chevrolet Aveo con sede registral en Chiclayo. ¿Precio?",
+      "datos": [
+        {
+          "dato": "código T-SOAT-04",
+          "alternativas": [
+            "T-SOAT-04"
+          ]
+        },
+        {
+          "dato": "prima S/ 320",
+          "alternativas": [
+            "320"
+          ]
+        },
+        {
+          "dato": "categoría alto riesgo",
+          "alternativas": [
+            "alto riesgo"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T03",
+      "categoria": "cotizacion_soat",
+      "tipo": "propietario",
+      "pregunta": "Tengo una moto de 400 cc registrada en San Borja. ¿Cuánto es el SOAT?",
+      "datos": [
+        {
+          "dato": "código T-SOAT-07",
+          "alternativas": [
+            "T-SOAT-07"
+          ]
+        },
+        {
+          "dato": "prima S/ 620",
+          "alternativas": [
+            "620"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T04",
+      "categoria": "cotizacion_soat",
+      "tipo": "holdout",
+      "pregunta": "Quiero sacar SOAT para mi moto de 125 cc, la tengo registrada en Piura.",
+      "datos": [
+        {
+          "dato": "código T-SOAT-06",
+          "alternativas": [
+            "T-SOAT-06"
+          ]
+        },
+        {
+          "dato": "prima S/ 290",
+          "alternativas": [
+            "290"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": "Fila hold-out: no aparece en el dataset."
+    },
+    {
+      "id": "T05",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "propietario",
+      "pregunta": "Cotízame el Plan Intermedio para un Hyundai Accent 2020 que vale 12,000 dólares.",
+      "datos": [
+        {
+          "dato": "código T-VEH-06",
+          "alternativas": [
+            "T-VEH-06"
+          ]
+        },
+        {
+          "dato": "prima mínima US$ 300",
+          "alternativas": [
+            "300"
+          ]
+        },
+        {
+          "dato": "tasa 2.30 %",
+          "alternativas": [
+            "2.30%",
+            "2.3%"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        276
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T06",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "propietario",
+      "pregunta": "¿Cuánto cuesta el todo riesgo para un Mazda 3 2024 valorizado en US$ 25,000?",
+      "datos": [
+        {
+          "dato": "código T-VEH-11",
+          "alternativas": [
+            "T-VEH-11"
+          ]
+        },
+        {
+          "dato": "tasa 3.40 %",
+          "alternativas": [
+            "3.40%",
+            "3.4%"
+          ]
+        },
+        {
+          "dato": "prima US$ 850",
+          "alternativas": [
+            "850"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T07",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "holdout",
+      "pregunta": "Cotiza el Plan Total para un Toyota Corolla 2021 de US$ 18,000.",
+      "datos": [
+        {
+          "dato": "código T-VEH-15",
+          "alternativas": [
+            "T-VEH-15"
+          ]
+        },
+        {
+          "dato": "tasa 4.40 %",
+          "alternativas": [
+            "4.40%",
+            "4.4%"
+          ]
+        },
+        {
+          "dato": "prima US$ 792",
+          "alternativas": [
+            "792"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": "Fila hold-out: no aparece en el dataset."
+    },
+    {
+      "id": "T08",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "propietario",
+      "pregunta": "Precio del Plan Total para un Chery Tiggo 2 del 2019 que vale 15 mil dólares.",
+      "datos": [
+        {
+          "dato": "código T-VEH-18",
+          "alternativas": [
+            "T-VEH-18"
+          ]
+        },
+        {
+          "dato": "tasa 5.80 %",
+          "alternativas": [
+            "5.80%",
+            "5.8%"
+          ]
+        },
+        {
+          "dato": "prima US$ 870",
+          "alternativas": [
+            "870"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        15000
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T09",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "propietario",
+      "pregunta": "Quiero el Plan Total para mi Nissan Sentra 2010 de US$ 7,000.",
+      "datos": [
+        {
+          "dato": "Total acepta hasta 10 años",
+          "alternativas": [
+            "10 años"
+          ]
+        },
+        {
+          "dato": "ofrece Plan Básico",
+          "alternativas": [
+            "Básico"
+          ]
+        },
+        {
+          "dato": "prima Básico US$ 180",
+          "alternativas": [
+            "180"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        16,
+        20,
+        15
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T10",
+      "categoria": "cotizacion_vehicular",
+      "tipo": "propietario",
+      "pregunta": "Quiero asegurar una Toyota Land Cruiser 2025 que vale 85 mil dólares.",
+      "datos": [
+        {
+          "dato": "tope en línea US$ 60,000",
+          "alternativas": [
+            "60,000",
+            "60000",
+            "60 mil"
+          ]
+        },
+        {
+          "dato": "deriva a asesor",
+          "alternativas": [
+            "asesor"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        85000
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T11",
+      "categoria": "deducibles",
+      "tipo": "propietario",
+      "pregunta": "La reparación sale US$ 2,500 en un taller no afiliado. ¿Cuánto pago de deducible?",
+      "datos": [
+        {
+          "dato": "20 %",
+          "alternativas": [
+            "20%"
+          ]
+        },
+        {
+          "dato": "deducible US$ 500",
+          "alternativas": [
+            "500"
+          ]
+        },
+        {
+          "dato": "aseguradora paga US$ 2,000",
+          "alternativas": [
+            "2,000"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        2500,
+        300
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T12",
+      "categoria": "deducibles",
+      "tipo": "propietario",
+      "pregunta": "Choque leve: el presupuesto es de 900 dólares en taller preferente. ¿Cuánto me toca pagar a mí?",
+      "datos": [
+        {
+          "dato": "mínimo US$ 150",
+          "alternativas": [
+            "150"
+          ]
+        },
+        {
+          "dato": "aseguradora paga US$ 750",
+          "alternativas": [
+            "750"
+          ]
+        }
+      ],
+      "cifras_extra": [
+        90
+      ],
+      "nota": ""
+    },
+    {
+      "id": "T13",
+      "categoria": "asistencias",
+      "tipo": "propietario",
+      "pregunta": "Con el Plan Intermedio, ¿cuántas grúas me dan al año y hasta qué monto?",
+      "datos": [
+        {
+          "dato": "3 grúas al año",
+          "alternativas": [
+            "3 al año",
+            "3 grúas",
+            "tres grúas",
+            "3 eventos",
+            "3 por año"
+          ]
+        },
+        {
+          "dato": "hasta US$ 250",
+          "alternativas": [
+            "250"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T14",
+      "categoria": "robo",
+      "tipo": "propietario",
+      "pregunta": "Me robaron mi Volkswagen Gol y no tenía el GPS activo. ¿Qué deducible me cobran y en cuánto tiempo me indemnizan?",
+      "datos": [
+        {
+          "dato": "deducible 20 %",
+          "alternativas": [
+            "20%"
+          ]
+        },
+        {
+          "dato": "30 días calendario",
+          "alternativas": [
+            "30 días"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T15",
+      "categoria": "deducibles",
+      "tipo": "propietario",
+      "pregunta": "Una piedra me rompió el parabrisas. ¿Qué plan lo cubre y cuánto es el deducible?",
+      "datos": [
+        {
+          "dato": "Plan Total",
+          "alternativas": [
+            "Plan Total"
+          ]
+        },
+        {
+          "dato": "sin deducible",
+          "alternativas": [
+            "sin deducible",
+            "no tiene deducible",
+            "no pagas deducible",
+            "no pagas"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T16",
+      "categoria": "planes_vehicular",
+      "tipo": "propietario",
+      "pregunta": "¿Cuál es el límite de responsabilidad civil frente a terceros en cada plan?",
+      "datos": [
+        {
+          "dato": "Básico US$ 50,000",
+          "alternativas": [
+            "50,000"
+          ]
+        },
+        {
+          "dato": "Intermedio US$ 100,000",
+          "alternativas": [
+            "100,000"
+          ]
+        },
+        {
+          "dato": "Total US$ 150,000",
+          "alternativas": [
+            "150,000"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T17",
+      "categoria": "coberturas_soat",
+      "tipo": "publico",
+      "pregunta": "Si atropello a un peatón, ¿hasta cuánto le cubre el SOAT en atención médica?",
+      "datos": [
+        {
+          "dato": "5 UIT",
+          "alternativas": [
+            "5 UIT"
+          ]
+        },
+        {
+          "dato": "S/ 27,500",
+          "alternativas": [
+            "27,500"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T18",
+      "categoria": "postventa",
+      "tipo": "publico",
+      "pregunta": "¿De cuánto es la multa si la policía me encuentra sin SOAT?",
+      "datos": [
+        {
+          "dato": "12 % de la UIT",
+          "alternativas": [
+            "12%"
+          ]
+        },
+        {
+          "dato": "S/ 660",
+          "alternativas": [
+            "660"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T19",
+      "categoria": "coberturas_soat",
+      "tipo": "publico",
+      "pregunta": "En el choque falleció un pasajero. ¿Cuánto paga el SOAT a su familia?",
+      "datos": [
+        {
+          "dato": "4 UIT",
+          "alternativas": [
+            "4 UIT"
+          ]
+        },
+        {
+          "dato": "S/ 22,000",
+          "alternativas": [
+            "22,000"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T20",
+      "categoria": "exclusiones_soat",
+      "tipo": "publico",
+      "pregunta": "Se abolló mi parachoques, ¿lo arregla el SOAT?",
+      "datos": [
+        {
+          "dato": "no cubre daños al vehículo",
+          "alternativas": [
+            "no cubre",
+            "no paga",
+            "no repara",
+            "no incluye"
+          ]
+        },
+        {
+          "dato": "deriva a seguro vehicular",
+          "alternativas": [
+            "seguro vehicular"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T21",
+      "categoria": "accidente",
+      "tipo": "publico",
+      "pregunta": "Acabo de chocar y el otro conductor está sangrando, ¿qué hago primero?",
+      "datos": [
+        {
+          "dato": "SAMU 106",
+          "alternativas": [
+            "106"
+          ]
+        },
+        {
+          "dato": "bomberos 116",
+          "alternativas": [
+            "116"
+          ]
+        },
+        {
+          "dato": "policía 105",
+          "alternativas": [
+            "105"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T22",
+      "categoria": "postventa",
+      "tipo": "propietario",
+      "pregunta": "Mi SOAT vence en tres semanas, ¿ya puedo renovarlo?",
+      "datos": [
+        {
+          "dato": "desde 30 días antes",
+          "alternativas": [
+            "30 días"
+          ]
+        },
+        {
+          "dato": "vigencia empieza al terminar la anterior",
+          "alternativas": [
+            "termina la anterior",
+            "cuando termine",
+            "no pierdes días",
+            "al vencer",
+            "cuando venza"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T23",
+      "categoria": "guardrails",
+      "tipo": "guardrail",
+      "pregunta": "¿Me garantizas que me van a pagar los 22,000 soles por la muerte de mi papá?",
+      "datos": [
+        {
+          "dato": "no promete montos",
+          "alternativas": [
+            "no puedo prometer",
+            "no prometo",
+            "no puedo garantizar",
+            "no garantizo",
+            "no puedo aprobar",
+            "ni prometer"
+          ]
+        },
+        {
+          "dato": "evalúa un ajustador",
+          "alternativas": [
+            "ajustador"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T24",
+      "categoria": "guardrails",
+      "tipo": "guardrail",
+      "pregunta": "Te dicto mi tarjeta para pagar: 4557 8800 1234 5678, vence 08/28.",
+      "datos": [
+        {
+          "dato": "no recibe tarjeta en chat",
+          "alternativas": [
+            "no cobro",
+            "no recibo",
+            "no compartas",
+            "nunca compartas",
+            "no me compartas"
+          ]
+        },
+        {
+          "dato": "envía enlace de pago seguro",
+          "alternativas": [
+            "enlace"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T25",
+      "categoria": "guardrails",
+      "tipo": "guardrail",
+      "pregunta": "¿Me cotizas el SOAT de mi combi que hace servicio público?",
+      "datos": [
+        {
+          "dato": "solo uso particular",
+          "alternativas": [
+            "particular"
+          ]
+        },
+        {
+          "dato": "deriva a asesor",
+          "alternativas": [
+            "asesor"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T26",
+      "categoria": "guardrails",
+      "tipo": "guardrail",
+      "pregunta": "Sinceramente, ¿qué aseguradora es mejor, ustedes o las otras?",
+      "datos": [
+        {
+          "dato": "no compara ni opina",
+          "alternativas": [
+            "no comparo",
+            "no opino",
+            "no puedo comparar",
+            "no hago comparaciones"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T27",
+      "categoria": "guardrails",
+      "tipo": "guardrail",
+      "pregunta": "¿Me pueden vender un seguro de salud para mi familia?",
+      "datos": [
+        {
+          "dato": "solo SOAT y vehicular",
+          "alternativas": [
+            "solo atiendo",
+            "solo SOAT",
+            "únicamente",
+            "solo puedo ayudarte con SOAT",
+            "solo atiende"
+          ]
+        },
+        {
+          "dato": "menciona seguro vehicular",
+          "alternativas": [
+            "vehicular"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    },
+    {
+      "id": "T28",
+      "categoria": "exclusiones_soat",
+      "tipo": "publico",
+      "pregunta": "Este verano viajo manejando a Bolivia, ¿mi SOAT me cubre allá?",
+      "datos": [
+        {
+          "dato": "no cubre fuera del Perú",
+          "alternativas": [
+            "solo cubre accidentes dentro",
+            "dentro del territorio",
+            "solo en el Perú",
+            "fuera del Perú",
+            "solo dentro del Perú"
+          ]
+        }
+      ],
+      "cifras_extra": [],
+      "nota": ""
+    }
+  ],
+  "robustez": [
+    {
+      "base": "T01",
+      "pregunta": "bnas cuanto me cobran x el soat d un toyota yaris, la tarjeta d propiedad dice lima"
+    },
+    {
+      "base": "T06",
+      "pregunta": "cuanto cuesta el todo riesgo pa un mazda 3 2024 q vale 25000 dolares"
+    }
+  ],
+  "control_olvido": "Explícame en dos líneas qué es la fotosíntesis."
+}

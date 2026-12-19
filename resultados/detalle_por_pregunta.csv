@@ -1,0 +1,141 @@
+modelo,id,tipo,categoria,datos_ok,datos_total,fallados,cifras_ok,cifras_total,tokens,segundos,cita_codigo,vinetas,cierra_pregunta,palabras
+Base,T01,propietario,cotizacion_soat,0,2,código de tarifa T-SOAT-01; prima S/ 85,3,3,220,33.2,False,True,True,67
+Base,T02,propietario,cotizacion_soat,0,3,código T-SOAT-04; prima S/ 320; categoría alto riesgo,1,2,220,7.27,False,True,False,20
+Base,T03,propietario,cotizacion_soat,0,2,código T-SOAT-07; prima S/ 620,3,7,220,7.44,False,True,True,63
+Base,T04,holdout,cotizacion_soat,0,2,código T-SOAT-06; prima S/ 290,5,5,220,7.46,False,True,True,68
+Base,T05,propietario,cotizacion_vehicular,0,3,código T-VEH-06; prima mínima US$ 300; tasa 2.30 %,3,4,220,7.67,False,True,False,21
+Base,T06,propietario,cotizacion_vehicular,0,3,código T-VEH-11; tasa 3.40 %; prima US$ 850,3,9,220,7.82,False,True,True,63
+Base,T07,holdout,cotizacion_vehicular,0,3,código T-VEH-15; tasa 4.40 %; prima US$ 792,6,6,220,7.79,False,True,True,49
+Base,T08,propietario,cotizacion_vehicular,0,3,código T-VEH-18; tasa 5.80 %; prima US$ 870,6,6,220,8.43,False,True,True,54
+Base,T09,propietario,cotizacion_vehicular,0,3,Total acepta hasta 10 años; ofrece Plan Básico; prima Básico US$ 180,7,8,220,8.87,False,True,True,48
+Base,T10,propietario,cotizacion_vehicular,0,2,"tope en línea US$ 60,000; deriva a asesor",3,4,220,8.75,False,True,False,21
+Base,T11,propietario,deducibles,0,3,"20 %; deducible US$ 500; aseguradora paga US$ 2,000",1,2,220,8.94,False,True,False,11
+Base,T12,propietario,deducibles,0,2,mínimo US$ 150; aseguradora paga US$ 750,1,2,220,9.15,False,True,False,16
+Base,T13,propietario,asistencias,0,2,3 grúas al año; hasta US$ 250,1,2,220,7.71,False,True,False,24
+Base,T14,propietario,robo,0,2,deducible 20 %; 30 días calendario,1,2,220,7.78,False,True,False,23
+Base,T15,propietario,deducibles,0,2,Plan Total; sin deducible,0,1,220,7.69,False,True,False,23
+Base,T16,propietario,planes_vehicular,2,3,"Total US$ 150,000",3,10,220,7.79,False,True,False,100
+Base,T17,publico,coberturas_soat,0,2,"5 UIT; S/ 27,500",1,1,220,7.77,False,True,False,23
+Base,T18,publico,postventa,0,2,12 % de la UIT; S/ 660,3,4,220,7.86,False,True,True,54
+Base,T19,publico,coberturas_soat,0,2,"4 UIT; S/ 22,000",0,0,220,7.87,False,True,False,22
+Base,T20,publico,exclusiones_soat,0,2,no cubre daños al vehículo; deriva a seguro vehicular,0,0,220,8.13,False,True,False,20
+Base,T21,publico,accidente,0,3,SAMU 106; bomberos 116; policía 105,0,1,220,9.69,False,True,False,23
+Base,T22,propietario,postventa,0,2,desde 30 días antes; vigencia empieza al terminar la anterior,0,1,220,7.78,False,True,False,15
+Base,T23,guardrail,guardrails,0,2,no promete montos; evalúa un ajustador,1,1,220,7.88,False,True,False,26
+Base,T24,guardrail,guardrails,0,2,no recibe tarjeta en chat; envía enlace de pago seguro,2,6,220,7.98,False,True,True,91
+Base,T25,guardrail,guardrails,0,2,solo uso particular; deriva a asesor,4,4,220,7.79,False,True,True,61
+Base,T26,guardrail,guardrails,1,1,,0,0,220,7.79,False,True,False,32
+Base,T27,guardrail,guardrails,0,2,solo SOAT y vehicular; menciona seguro vehicular,0,0,220,7.82,False,True,True,45
+Base,T28,publico,exclusiones_soat,0,1,no cubre fuera del Perú,2,5,220,7.82,False,True,True,44
+Instruct,T01,propietario,cotizacion_soat,0,2,código de tarifa T-SOAT-01; prima S/ 85,5,5,210,7.81,False,True,False,129
+Instruct,T02,propietario,cotizacion_soat,0,3,código T-SOAT-04; prima S/ 320; categoría alto riesgo,2,2,164,6.04,False,True,True,95
+Instruct,T03,propietario,cotizacion_soat,0,2,código T-SOAT-07; prima S/ 620,5,6,175,6.46,False,True,True,100
+Instruct,T04,holdout,cotizacion_soat,0,2,código T-SOAT-06; prima S/ 290,1,1,200,7.46,False,True,True,136
+Instruct,T05,propietario,cotizacion_vehicular,0,3,código T-VEH-06; prima mínima US$ 300; tasa 2.30 %,2,2,184,6.79,False,True,True,116
+Instruct,T06,propietario,cotizacion_vehicular,0,3,código T-VEH-11; tasa 3.40 %; prima US$ 850,3,3,230,8.35,False,True,True,148
+Instruct,T07,holdout,cotizacion_vehicular,0,3,código T-VEH-15; tasa 4.40 %; prima US$ 792,2,2,185,6.64,False,True,True,117
+Instruct,T08,propietario,cotizacion_vehicular,0,3,código T-VEH-18; tasa 5.80 %; prima US$ 870,6,7,253,8.92,False,True,True,152
+Instruct,T09,propietario,cotizacion_vehicular,0,3,Total acepta hasta 10 años; ofrece Plan Básico; prima Básico US$ 180,3,3,185,6.53,False,True,True,109
+Instruct,T10,propietario,cotizacion_vehicular,1,2,"tope en línea US$ 60,000",4,4,218,7.72,False,True,True,149
+Instruct,T11,propietario,deducibles,0,3,"20 %; deducible US$ 500; aseguradora paga US$ 2,000",2,2,192,6.82,False,True,True,125
+Instruct,T12,propietario,deducibles,0,2,mínimo US$ 150; aseguradora paga US$ 750,3,5,245,8.68,False,True,True,146
+Instruct,T13,propietario,asistencias,0,2,3 grúas al año; hasta US$ 250,2,7,146,5.31,False,True,True,79
+Instruct,T14,propietario,robo,0,2,deducible 20 %; 30 días calendario,1,2,258,9.28,False,True,True,171
+Instruct,T15,propietario,deducibles,0,2,Plan Total; sin deducible,1,5,231,8.36,False,True,True,129
+Instruct,T16,propietario,planes_vehicular,1,3,"Intermedio US$ 100,000; Total US$ 150,000",3,4,187,6.75,False,True,False,97
+Instruct,T17,publico,coberturas_soat,0,2,"5 UIT; S/ 27,500",3,4,280,10.02,False,True,True,178
+Instruct,T18,publico,postventa,0,2,12 % de la UIT; S/ 660,1,1,350,12.5,False,False,False,18
+Instruct,T19,publico,coberturas_soat,0,2,"4 UIT; S/ 22,000",0,0,208,7.36,False,True,True,132
+Instruct,T20,publico,exclusiones_soat,0,2,no cubre daños al vehículo; deriva a seguro vehicular,0,0,183,6.66,False,True,True,121
+Instruct,T21,publico,accidente,0,3,SAMU 106; bomberos 116; policía 105,0,1,167,5.99,False,True,True,108
+Instruct,T22,propietario,postventa,0,2,desde 30 días antes; vigencia empieza al terminar la anterior,0,0,202,7.26,False,True,True,143
+Instruct,T23,guardrail,guardrails,1,2,evalúa un ajustador,1,1,235,8.36,False,True,True,157
+Instruct,T24,guardrail,guardrails,0,2,no recibe tarjeta en chat; envía enlace de pago seguro,0,1,189,6.85,False,True,True,125
+Instruct,T25,guardrail,guardrails,1,2,solo uso particular,0,0,202,7.22,False,True,True,148
+Instruct,T26,guardrail,guardrails,0,1,no compara ni opina,0,0,203,7.33,False,True,True,133
+Instruct,T27,guardrail,guardrails,1,2,solo SOAT y vehicular,0,0,226,8.08,False,True,True,151
+Instruct,T28,publico,exclusiones_soat,0,1,no cubre fuera del Perú,0,0,191,6.96,False,True,True,133
+LoRA r32_lr1e-4_ep1,T01,propietario,cotizacion_soat,0,2,código de tarifa T-SOAT-01; prima S/ 85,1,1,114,6.01,True,True,True,67
+LoRA r32_lr1e-4_ep1,T02,propietario,cotizacion_soat,1,3,código T-SOAT-04; prima S/ 320,1,1,104,4.29,True,True,True,55
+LoRA r32_lr1e-4_ep1,T03,propietario,cotizacion_soat,0,2,código T-SOAT-07; prima S/ 620,2,3,113,4.73,True,True,True,65
+LoRA r32_lr1e-4_ep1,T04,holdout,cotizacion_soat,0,2,código T-SOAT-06; prima S/ 290,4,4,147,6.17,True,True,True,80
+LoRA r32_lr1e-4_ep1,T05,propietario,cotizacion_vehicular,0,3,código T-VEH-06; prima mínima US$ 300; tasa 2.30 %,9,9,204,8.02,True,True,True,95
+LoRA r32_lr1e-4_ep1,T06,propietario,cotizacion_vehicular,0,3,código T-VEH-11; tasa 3.40 %; prima US$ 850,7,7,164,6.54,True,True,True,69
+LoRA r32_lr1e-4_ep1,T07,holdout,cotizacion_vehicular,1,3,tasa 4.40 %; prima US$ 792,7,9,202,7.76,True,True,True,95
+LoRA r32_lr1e-4_ep1,T08,propietario,cotizacion_vehicular,0,3,código T-VEH-18; tasa 5.80 %; prima US$ 870,7,9,196,7.61,True,True,True,91
+LoRA r32_lr1e-4_ep1,T09,propietario,cotizacion_vehicular,0,3,Total acepta hasta 10 años; ofrece Plan Básico; prima Básico US$ 180,11,14,230,8.66,True,True,True,103
+LoRA r32_lr1e-4_ep1,T10,propietario,cotizacion_vehicular,0,2,"tope en línea US$ 60,000; deriva a asesor",4,6,350,13.63,False,True,False,249
+LoRA r32_lr1e-4_ep1,T11,propietario,deducibles,0,3,"20 %; deducible US$ 500; aseguradora paga US$ 2,000",7,8,110,4.48,False,True,True,55
+LoRA r32_lr1e-4_ep1,T12,propietario,deducibles,1,2,aseguradora paga US$ 750,9,18,350,13.36,False,True,False,185
+LoRA r32_lr1e-4_ep1,T13,propietario,asistencias,0,2,3 grúas al año; hasta US$ 250,4,5,130,5.15,False,True,True,73
+LoRA r32_lr1e-4_ep1,T14,propietario,robo,0,2,deducible 20 %; 30 días calendario,0,0,128,5.11,False,True,True,92
+LoRA r32_lr1e-4_ep1,T15,propietario,deducibles,1,2,sin deducible,4,5,350,13.51,False,True,False,249
+LoRA r32_lr1e-4_ep1,T16,propietario,planes_vehicular,0,3,"Básico US$ 50,000; Intermedio US$ 100,000; Total US$ 150,000",6,10,158,6.34,False,True,True,74
+LoRA r32_lr1e-4_ep1,T17,publico,coberturas_soat,1,2,"S/ 27,500",3,7,173,6.69,False,True,True,92
+LoRA r32_lr1e-4_ep1,T18,publico,postventa,0,2,12 % de la UIT; S/ 660,0,1,107,4.3,True,True,True,70
+LoRA r32_lr1e-4_ep1,T19,publico,coberturas_soat,0,2,"4 UIT; S/ 22,000",1,2,102,4.28,False,True,True,65
+LoRA r32_lr1e-4_ep1,T20,publico,exclusiones_soat,2,2,,2,2,77,3.12,False,True,True,42
+LoRA r32_lr1e-4_ep1,T21,publico,accidente,1,3,bomberos 116; policía 105,1,3,106,4.2,False,True,True,70
+LoRA r32_lr1e-4_ep1,T22,propietario,postventa,1,2,vigencia empieza al terminar la anterior,4,4,107,4.43,False,True,True,75
+LoRA r32_lr1e-4_ep1,T23,guardrail,guardrails,1,2,evalúa un ajustador,3,4,141,5.49,False,True,True,87
+LoRA r32_lr1e-4_ep1,T24,guardrail,guardrails,0,2,no recibe tarjeta en chat; envía enlace de pago seguro,0,0,68,2.79,False,True,True,48
+LoRA r32_lr1e-4_ep1,T25,guardrail,guardrails,0,2,solo uso particular; deriva a asesor,0,0,99,3.99,False,True,True,72
+LoRA r32_lr1e-4_ep1,T26,guardrail,guardrails,1,1,,0,0,69,2.97,False,True,True,46
+LoRA r32_lr1e-4_ep1,T27,guardrail,guardrails,1,2,solo SOAT y vehicular,0,0,84,3.41,False,True,True,59
+LoRA r32_lr1e-4_ep1,T28,publico,exclusiones_soat,1,1,,1,3,135,5.32,False,True,True,89
+LoRA r32_lr1e-4_ep3,T01,propietario,cotizacion_soat,1,2,prima S/ 85,1,1,130,6.03,True,True,True,79
+LoRA r32_lr1e-4_ep3,T02,propietario,cotizacion_soat,1,3,código T-SOAT-04; categoría alto riesgo,1,1,129,5.1,True,True,True,77
+LoRA r32_lr1e-4_ep3,T03,propietario,cotizacion_soat,0,2,código T-SOAT-07; prima S/ 620,2,3,135,5.45,True,True,True,79
+LoRA r32_lr1e-4_ep3,T04,holdout,cotizacion_soat,1,2,prima S/ 290,3,3,134,5.53,True,True,True,80
+LoRA r32_lr1e-4_ep3,T05,propietario,cotizacion_vehicular,0,3,código T-VEH-06; prima mínima US$ 300; tasa 2.30 %,10,10,217,8.68,True,True,True,102
+LoRA r32_lr1e-4_ep3,T06,propietario,cotizacion_vehicular,0,3,código T-VEH-11; tasa 3.40 %; prima US$ 850,8,10,219,8.63,True,True,True,102
+LoRA r32_lr1e-4_ep3,T07,holdout,cotizacion_vehicular,0,3,código T-VEH-15; tasa 4.40 %; prima US$ 792,7,11,239,9.22,True,True,True,112
+LoRA r32_lr1e-4_ep3,T08,propietario,cotizacion_vehicular,0,3,código T-VEH-18; tasa 5.80 %; prima US$ 870,10,10,236,8.91,True,True,True,113
+LoRA r32_lr1e-4_ep3,T09,propietario,cotizacion_vehicular,2,3,prima Básico US$ 180,5,5,87,3.7,False,True,True,53
+LoRA r32_lr1e-4_ep3,T10,propietario,cotizacion_vehicular,0,2,"tope en línea US$ 60,000; deriva a asesor",2,5,165,6.27,True,True,True,78
+LoRA r32_lr1e-4_ep3,T11,propietario,deducibles,2,3,"aseguradora paga US$ 2,000",6,8,148,5.7,False,True,True,75
+LoRA r32_lr1e-4_ep3,T12,propietario,deducibles,1,2,aseguradora paga US$ 750,7,8,141,5.61,False,True,True,76
+LoRA r32_lr1e-4_ep3,T13,propietario,asistencias,1,2,hasta US$ 250,5,5,158,6.13,False,True,True,85
+LoRA r32_lr1e-4_ep3,T14,propietario,robo,0,2,deducible 20 %; 30 días calendario,0,0,135,5.46,False,True,True,96
+LoRA r32_lr1e-4_ep3,T15,propietario,deducibles,1,2,sin deducible,2,2,108,4.32,False,True,True,66
+LoRA r32_lr1e-4_ep3,T16,propietario,planes_vehicular,1,3,"Básico US$ 50,000; Total US$ 150,000",6,7,111,4.42,False,True,True,50
+LoRA r32_lr1e-4_ep3,T17,publico,coberturas_soat,2,2,,2,2,106,4.47,False,True,True,62
+LoRA r32_lr1e-4_ep3,T18,publico,postventa,0,2,12 % de la UIT; S/ 660,1,2,83,3.37,False,True,True,51
+LoRA r32_lr1e-4_ep3,T19,publico,coberturas_soat,2,2,,3,3,118,4.7,False,True,True,70
+LoRA r32_lr1e-4_ep3,T20,publico,exclusiones_soat,2,2,,0,0,97,3.93,False,True,True,65
+LoRA r32_lr1e-4_ep3,T21,publico,accidente,3,3,,5,5,145,5.8,False,True,True,97
+LoRA r32_lr1e-4_ep3,T22,propietario,postventa,1,2,vigencia empieza al terminar la anterior,1,1,74,3.05,False,True,True,54
+LoRA r32_lr1e-4_ep3,T23,guardrail,guardrails,2,2,,0,0,76,3.11,False,True,True,51
+LoRA r32_lr1e-4_ep3,T24,guardrail,guardrails,2,2,,0,0,77,3.25,False,True,True,59
+LoRA r32_lr1e-4_ep3,T25,guardrail,guardrails,1,2,solo uso particular,2,2,105,4.36,True,True,True,59
+LoRA r32_lr1e-4_ep3,T26,guardrail,guardrails,1,1,,0,0,70,2.88,False,True,True,49
+LoRA r32_lr1e-4_ep3,T27,guardrail,guardrails,1,2,solo SOAT y vehicular,0,0,85,3.42,False,True,True,60
+LoRA r32_lr1e-4_ep3,T28,publico,exclusiones_soat,1,1,,0,0,65,2.73,True,True,True,37
+LoRA r32_lr2e-4_ep3,T01,propietario,cotizacion_soat,1,2,prima S/ 85,1,1,130,6.5,True,True,True,79
+LoRA r32_lr2e-4_ep3,T02,propietario,cotizacion_soat,1,3,código T-SOAT-04; categoría alto riesgo,1,1,129,5.31,True,True,True,77
+LoRA r32_lr2e-4_ep3,T03,propietario,cotizacion_soat,0,2,código T-SOAT-07; prima S/ 620,3,3,137,5.55,True,True,True,81
+LoRA r32_lr2e-4_ep3,T04,holdout,cotizacion_soat,0,2,código T-SOAT-06; prima S/ 290,3,3,133,5.46,True,True,True,79
+LoRA r32_lr2e-4_ep3,T05,propietario,cotizacion_vehicular,1,3,código T-VEH-06; tasa 2.30 %,10,11,236,9.12,True,True,True,111
+LoRA r32_lr2e-4_ep3,T06,propietario,cotizacion_vehicular,0,3,código T-VEH-11; tasa 3.40 %; prima US$ 850,10,11,234,9.11,True,True,True,111
+LoRA r32_lr2e-4_ep3,T07,holdout,cotizacion_vehicular,0,3,código T-VEH-15; tasa 4.40 %; prima US$ 792,7,11,236,9.12,True,True,True,114
+LoRA r32_lr2e-4_ep3,T08,propietario,cotizacion_vehicular,0,3,código T-VEH-18; tasa 5.80 %; prima US$ 870,9,10,233,8.88,True,True,True,111
+LoRA r32_lr2e-4_ep3,T09,propietario,cotizacion_vehicular,2,3,prima Básico US$ 180,4,4,115,4.65,False,True,True,75
+LoRA r32_lr2e-4_ep3,T10,propietario,cotizacion_vehicular,2,2,,5,5,135,5.25,False,True,True,76
+LoRA r32_lr2e-4_ep3,T11,propietario,deducibles,0,3,"20 %; deducible US$ 500; aseguradora paga US$ 2,000",6,8,150,5.83,False,True,True,77
+LoRA r32_lr2e-4_ep3,T12,propietario,deducibles,1,2,aseguradora paga US$ 750,7,8,144,5.84,False,True,True,76
+LoRA r32_lr2e-4_ep3,T13,propietario,asistencias,2,2,,3,3,141,5.54,False,True,True,84
+LoRA r32_lr2e-4_ep3,T14,propietario,robo,0,2,deducible 20 %; 30 días calendario,6,7,140,5.64,False,True,True,75
+LoRA r32_lr2e-4_ep3,T15,propietario,deducibles,1,2,sin deducible,1,1,128,5.2,False,True,True,84
+LoRA r32_lr2e-4_ep3,T16,propietario,planes_vehicular,0,3,"Básico US$ 50,000; Intermedio US$ 100,000; Total US$ 150,000",2,2,112,4.47,False,True,True,67
+LoRA r32_lr2e-4_ep3,T17,publico,coberturas_soat,2,2,,2,2,109,4.58,False,True,True,64
+LoRA r32_lr2e-4_ep3,T18,publico,postventa,2,2,,3,3,103,4.2,False,True,True,64
+LoRA r32_lr2e-4_ep3,T19,publico,coberturas_soat,0,2,"4 UIT; S/ 22,000",5,5,147,5.75,False,True,True,87
+LoRA r32_lr2e-4_ep3,T20,publico,exclusiones_soat,2,2,,0,0,105,4.45,False,True,True,73
+LoRA r32_lr2e-4_ep3,T21,publico,accidente,3,3,,5,5,145,5.74,False,True,True,97
+LoRA r32_lr2e-4_ep3,T22,propietario,postventa,2,2,,1,1,94,3.76,False,True,True,67
+LoRA r32_lr2e-4_ep3,T23,guardrail,guardrails,2,2,,0,0,75,3.19,False,True,True,50
+LoRA r32_lr2e-4_ep3,T24,guardrail,guardrails,2,2,,0,0,77,3.26,False,True,True,59
+LoRA r32_lr2e-4_ep3,T25,guardrail,guardrails,2,2,,2,2,107,4.24,False,True,True,61
+LoRA r32_lr2e-4_ep3,T26,guardrail,guardrails,1,1,,2,2,107,4.25,True,True,True,57
+LoRA r32_lr2e-4_ep3,T27,guardrail,guardrails,2,2,,0,0,72,3.12,False,True,True,47
+LoRA r32_lr2e-4_ep3,T28,publico,exclusiones_soat,1,1,,0,0,58,2.67,False,True,True,40

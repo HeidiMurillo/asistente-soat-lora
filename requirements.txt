@@ -1,0 +1,14 @@
+# Dependencias del proyecto (probado para Google Colab con GPU T4).
+# En Colab no hace falta instalar nada a mano: la sección 1.2 del notebook instala Unsloth con esta versión.
+# Unsloth trae compatibles: torch, transformers, trl, peft, bitsandbytes, accelerate y datasets.
+unsloth==2026.11.13
+unsloth_zoo==2026.11.13
+
+# Evaluación, tablas y gráficos (ya vienen en Colab)
+pandas
+numpy
+matplotlib
+tabulate        # para exportar tablas a markdown en el reporte
+
+# Para ejecutar el notebook fuera de Colab
+jupyter
